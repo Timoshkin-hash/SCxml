@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9095d1be-5e05-4cb1-a766-9f859ae28562">
+  <producedTypes>
+    <objectType typeId="f1de7e45-bf03-40b6-a437-2e36441e1577" valueTypeId="ca2592aa-3952-4087-9f5c-271b24a819a0"/>
+    <refType typeId="561793d3-b2a0-405d-a497-4e9cc63570d3" valueTypeId="f5ba129d-60de-4a67-8ed9-19ac5680054e"/>
+    <selectionType typeId="3dec794c-8467-46f5-9d33-7a86d968f1f4" valueTypeId="4d3f3bc7-9051-4aa0-b855-f2217a8c1b1d"/>
+    <listType typeId="3c469715-dd74-4be3-92cf-9361536b558f" valueTypeId="0bd29a2d-7b8f-4ce3-bdd3-62b7d61722e3"/>
+    <managerType typeId="09cad536-9839-43ca-a1a9-ae5d626bd55b" valueTypeId="80de925c-5f0b-4d87-8519-f8c0cb288958"/>
+    <containerType typeId="e5d24621-26e8-425e-8c7e-e0cbdd2c197c" valueTypeId="31ab0da0-0f44-452d-9f94-0965e83b5a8c"/>
+  </producedTypes>
+  <name>ПричиныСписания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Причины списания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ПричиныСписания.StandardAttribute.Description</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ПричиныСписания.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Причина списания</value>
+  </objectPresentation>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="1faa1e8f-4a7b-4683-bae5-b997151d09f7">
+      <name>Брак</name>
+      <description>Брак</description>
+      <code>000000002</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="f975b720-bdc3-4353-8bce-dfa181b15667">
+      <name>Использовано</name>
+      <description>Использовано</description>
+      <code>000000001</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="5b068226-4075-4c52-bf94-970173965d97">
+      <name>Продажа</name>
+      <description>Продажа</description>
+      <code>000000003</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

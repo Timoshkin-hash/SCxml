@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a010e501-6536-4909-96e8-7be1e5cedc49">
+  <producedTypes>
+    <objectType typeId="df370bc9-3bd5-4cc3-9e07-d700ab5ee5d9" valueTypeId="620dd0b0-6482-4d9c-a1a6-5c249deb45e5"/>
+    <refType typeId="f902c024-fe55-4f36-a8db-8b72ffc8fcdf" valueTypeId="29f427ba-b5ac-4f5a-ac24-4106376babc4"/>
+    <selectionType typeId="6d7f5bf8-9d52-4a80-987b-50f20c7d2385" valueTypeId="b23d7b4e-8cce-4171-87a8-435ed61ea9cb"/>
+    <listType typeId="acc9df04-c9cc-4a17-b7bd-b73f8a9b2b8e" valueTypeId="149f807b-bfce-4b19-971b-74f8371831bc"/>
+    <managerType typeId="3f4554d1-8128-447d-86a5-36fb72ba991b" valueTypeId="6baf2169-dfcb-49fe-b8ff-a1d88d53412b"/>
+  </producedTypes>
+  <name>Устройства</name>
+  <synonym>
+    <key>ru</key>
+    <value>Устройства</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Устройства.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Устройства.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Устройство</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="53b12433-95e5-4196-97ce-88c39a2bb6ff">
+      <name>Компьютер</name>
+      <description>Компьютер</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="1c14d364-3031-45fc-aa4a-461e6fb08274">
+      <name>Ноутбук</name>
+      <description>Ноутбук</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
+      </code>
+    </items>
+    <items id="0d9a8b24-16cc-4e3d-9536-7ac076ce0f8e">
+      <name>Телевизор</name>
+      <description>Телевизор</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="bd441f6b-3946-4b1e-a541-b0ef1c16b65b">
+      <name>Телефон</name>
+      <description>Телефон</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

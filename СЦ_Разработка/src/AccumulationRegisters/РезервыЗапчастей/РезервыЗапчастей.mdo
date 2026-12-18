@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9577f922-9571-4d3b-9da4-7b84aa78e9bd">
+  <producedTypes>
+    <selectionType typeId="71eee753-8fb3-4c46-a76b-a7d03f3e02d6" valueTypeId="489c2a90-13ec-4b35-ad80-bec6ef23ffd9"/>
+    <listType typeId="6fcee499-ba27-4c09-b2f0-c8c05300312d" valueTypeId="4f76db97-decf-4eaf-b202-04cf4c059d42"/>
+    <managerType typeId="e71fab0a-a41e-4f0e-9796-4cc0c6a2c7bb" valueTypeId="4bd299a6-eb22-4c06-a05f-431c16330821"/>
+    <recordSetType typeId="1a2c3846-c00c-4433-ab78-ad82b7707810" valueTypeId="9645b4ef-5edb-48f5-87b9-d3b530b36692"/>
+    <recordKeyType typeId="8bdde41b-bf78-4331-b390-c25d4077ef37" valueTypeId="4f078645-20e2-4734-8a57-accb82353767"/>
+    <recordType typeId="2b83066e-3a71-4dcd-b7e3-a64f62d0f685" valueTypeId="a818a6b7-6cd3-42b3-a241-49dfbbf3ccd9"/>
+  </producedTypes>
+  <name>РезервыЗапчастей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Резервы запчастей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Резерв запчастей</value>
+  </listPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Учет зарезервированных под заказы запчастей</value>
+  </explanation>
+  <resources uuid="0571842e-36b4-48ad-ace1-4214b8b4e03d">
+    <name>КоличествоРезерв</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество резерв</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="2adde803-4343-4e9a-ad5f-98c11637b865">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="d4f78916-e488-49f9-bc72-6ab850898bcf">
+    <name>Запчасть</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запчасть</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Запчасти</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="55674b9e-7d77-49e5-af17-a6fee659d35b">
+    <name>Заказ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказНаРемонт</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

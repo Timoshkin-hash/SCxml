@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8fdea5b8-e25e-46d6-9c93-c95af2b43d97">
+  <name>Документооборот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документооборот</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>StdPicture.DocumentJournal</picture>
+  </picture>
+  <subsystems>Статусы</subsystems>
+  <subsystems>Заказы</subsystems>
+  <subsystems>Гарантия</subsystems>
+</mdclass:Subsystem>

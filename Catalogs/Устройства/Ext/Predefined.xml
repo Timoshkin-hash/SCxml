@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="53b12433-95e5-4196-97ce-88c39a2bb6ff">
+		<Name>Компьютер</Name>
+		<Code>000000003</Code>
+		<Description>Компьютер</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="1c14d364-3031-45fc-aa4a-461e6fb08274">
+		<Name>Ноутбук</Name>
+		<Code>000000004</Code>
+		<Description>Ноутбук</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="0d9a8b24-16cc-4e3d-9536-7ac076ce0f8e">
+		<Name>Телевизор</Name>
+		<Code>000000002</Code>
+		<Description>Телевизор</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="bd441f6b-3946-4b1e-a541-b0ef1c16b65b">
+		<Name>Телефон</Name>
+		<Code>000000001</Code>
+		<Description>Телефон</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

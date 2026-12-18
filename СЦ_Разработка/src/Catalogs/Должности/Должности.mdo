@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a1f08a62-1448-4b03-99ff-91c2e9f27be6">
+  <producedTypes>
+    <objectType typeId="4b5ea987-9e61-4656-9650-0d76d7e5b524" valueTypeId="c309ee42-a5e3-4ef1-a434-39afdd98b69a"/>
+    <refType typeId="2527ea7c-2c74-402a-935e-057c6b7fee4d" valueTypeId="789de89d-5b3f-48d5-a1c7-ba27a7fced22"/>
+    <selectionType typeId="5cb79d2b-b64d-4232-a21a-9f84ae91b21f" valueTypeId="d23c6bd4-edcd-44ed-b0b8-c1a93255da79"/>
+    <listType typeId="33c77300-bf89-43c2-aea1-35bb15e78e8b" valueTypeId="d6fddb1c-9e21-4365-84c8-730a4a5ed883"/>
+    <managerType typeId="dd000859-475c-4314-926e-9cddec06f3a3" valueTypeId="3ecc9b09-b622-4c45-8422-da83d58dd0ac"/>
+  </producedTypes>
+  <name>Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <comment>Хранение перечня должностей</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Должности.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Должности.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="e8224538-7fd7-4cfe-9d6a-405151660331">
+      <name>Администратор</name>
+      <description>Администратор</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="3c3784cd-528a-4cd5-878b-54e78c161b6e">
+      <name>Кладовщик</name>
+      <description>Кладовщик</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
+      </code>
+    </items>
+    <items id="139a15d7-0bb2-4aec-842e-0a1b7806ac7e">
+      <name>Мастер</name>
+      <description>Мастер</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="80f68742-0a57-4da3-a68d-e3d93c75307f">
+      <name>Менеджер</name>
+      <description>Менеджер</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

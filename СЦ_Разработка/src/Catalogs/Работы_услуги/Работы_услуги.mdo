@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46d3b589-02fa-42e7-8ad1-7d20f9e83fa4">
+  <producedTypes>
+    <objectType typeId="8205c6af-086b-4020-9eb8-337c1cff0cf7" valueTypeId="bd673dc8-f3b8-4d1e-9f65-27bd013d4aef"/>
+    <refType typeId="61471cff-0bf4-4aae-a4d4-cadd793b445b" valueTypeId="1776ca0b-c035-4d5f-a6bd-74aa479ee555"/>
+    <selectionType typeId="c2962209-d8ad-414c-a41d-44d5a436dd21" valueTypeId="92dc44fa-c6b4-4fe4-98a0-715e5675657c"/>
+    <listType typeId="95219931-6ab9-4b20-b54a-c57339697de4" valueTypeId="5b137f39-d4c5-4a7b-b747-ee6854b516f0"/>
+    <managerType typeId="038c9f4b-3cbb-4c75-bdc8-da7d691ed29a" valueTypeId="011b485e-e44b-461a-a762-58fbcf3c5101"/>
+  </producedTypes>
+  <name>Работы_услуги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работы услуги</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Работы_услуги.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Работы_услуги.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Работа (услуга)</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="09c98b4b-baf3-4566-ba8b-37fa4536eebb">
+      <name>Диагностика</name>
+      <description>Диагностика</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="99fc365d-688e-4749-9669-736eb1e17818">
+      <name>ЗаменаЭкрана</name>
+      <description>Замена экрана</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="d24604a0-8c4e-4bfe-83c4-6c4a0dcfd9bc">
+      <name>ЗаменаАКБ</name>
+      <description>Замена АКБ</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="3f4ec920-495c-4837-8913-10e06a63b68a">
+      <name>ЧисткаОтПыли</name>
+      <description>Чистка от пыли</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
+      </code>
+    </items>
+    <items id="43ad0937-c5bd-494b-9fc7-1a23d02a991a">
+      <name>Перепрошивка</name>
+      <description>Перепрошивка</description>
+      <code xsi:type="core:StringValue">
+        <value>000000005</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="ea774999-f735-49c7-9334-8287587829d2">
+    <name>Стоимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ab1c13c1-0f8b-4fcb-95a4-4a60f4fb0f22">
+    <name>НормаВремени</name>
+    <synonym>
+      <key>ru</key>
+      <value>Норма времени</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Time</dateFractions>
+      </dateQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ДФ=ЧЧ:мм</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ДФ=ЧЧ:мм</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

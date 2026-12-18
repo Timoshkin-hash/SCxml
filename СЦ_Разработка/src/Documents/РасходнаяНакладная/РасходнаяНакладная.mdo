@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2114e9b1-3c93-43c7-8fe7-d9457af9c054">
+  <producedTypes>
+    <objectType typeId="92183915-ebfc-4c19-b728-fdfee8181131" valueTypeId="57a44028-8294-4962-aeda-713aa91996c9"/>
+    <refType typeId="7f8bdb31-7cde-445e-9724-c6e3e6d21f1d" valueTypeId="b503d7f0-f989-435b-a048-aa71c6615637"/>
+    <selectionType typeId="1abd1789-9c08-4cde-bf1e-5c907d6848ea" valueTypeId="b90e1bac-45c6-465a-88de-4e8b8fc45604"/>
+    <listType typeId="686bf56e-7c7e-48b4-add7-e8f98f432c05" valueTypeId="59b28db4-80f8-4c74-aad2-c02c8e3840eb"/>
+    <managerType typeId="b4dcb661-b1ba-4773-8a1c-34ad853ff82d" valueTypeId="111b741f-3fcf-4375-a758-67466ab9c163"/>
+  </producedTypes>
+  <name>РасходнаяНакладная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расходная накладная</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РасходнаяНакладная.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Расходная накладная</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Расходные накладные</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ОстаткиЗапчастей</registerRecords>
+  <registerRecords>AccumulationRegister.РезервыЗапчастей</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="f439846a-ad29-4e39-adf3-b52506979da0">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8522e2a1-e5cd-4e49-935f-d150bfb7d348">
+    <name>Заказ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказНаРемонт</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="07f0cf75-d4b1-4c04-bcf1-4040fb4ddbc8">
+    <name>ПричинаСписания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Причина списания</value>
+    </synonym>
+    <type>
+      <types>ChartOfCharacteristicTypesRef.ПричиныСписания</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="8a39368a-b0b9-4092-91c0-d32b02b0c6cb">
+    <producedTypes>
+      <objectType typeId="6234fe7c-1650-41bf-958e-709c9bfec224" valueTypeId="ac77ea22-d8ef-468c-a66c-3cab261517a9"/>
+      <rowType typeId="398dd814-7085-4fc0-bbc3-33e0954bac2a" valueTypeId="29c8c39e-5c13-4530-9d46-34cafd05b92e"/>
+    </producedTypes>
+    <name>ЗапчастиТЧ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запчасти ТЧ</value>
+    </synonym>
+    <attributes uuid="627d23ab-d6cc-40a9-a886-b21497c6f4c1">
+      <name>Запчасть</name>
+      <synonym>
+        <key>ru</key>
+        <value>Запчасть</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Запчасти</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5bc8ceda-1d48-47d9-840c-27e6e2f24691">
+      <name>КоличествоРезерв</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество резерв</value>
+      </synonym>
+      <comment>Количество из резерва (автозаполнение)</comment>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="faa40d4d-63c6-4f1f-ba70-4c046b5b6294">
+      <name>КоличествоСписать</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество списать</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>3</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

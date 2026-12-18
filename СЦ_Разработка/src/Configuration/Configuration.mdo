@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e4364eaa-bb7a-491b-bbaa-7ab583ae76aa">
+  <name>ИССЦремонтаэлектроники</name>
+  <synonym>
+    <key>ru</key>
+    <value>ИС СЦ ремонта электроники</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="535b2bb4-fdaa-4136-a727-476ad18ce542"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="4e24bc31-8c3e-4ca3-9ce0-e08c52e699d8"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="9830e027-1ec9-4e5b-acc0-7cf014f6ec93"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="0376baba-fc04-47a4-ab26-ee3b1e979b25"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="0dee0b2d-de42-4706-b289-a94f0c32ba13"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="b9fda9ae-30bd-46a2-9d17-592f144a380b"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="fb270428-ac08-410a-b84c-0eac1fc16fc3"/>
+  <configurationExtensionCompatibilityMode>8.3.25</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.25</compatibilityMode>
+  <languages uuid="c6e268ba-1eca-456e-924c-d8de6fb96494">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Справочники</subsystems>
+  <subsystems>Subsystem.Документооборот</subsystems>
+  <subsystems>Subsystem.Учет</subsystems>
+  <subsystems>Subsystem.Склад</subsystems>
+  <subsystems>Subsystem.Отчеты</subsystems>
+  <catalogs>Catalog.Запчасти</catalogs>
+  <catalogs>Catalog.Клиенты</catalogs>
+  <catalogs>Catalog.Производители</catalogs>
+  <catalogs>Catalog.Устройства</catalogs>
+  <catalogs>Catalog.Модели</catalogs>
+  <catalogs>Catalog.Должности</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.Работы_услуги</catalogs>
+  <catalogs>Catalog.Склады</catalogs>
+  <documents>Document.ЗаказНаРемонт</documents>
+  <documents>Document.ПриходнаяНакладная</documents>
+  <documents>Document.РасходнаяНакладная</documents>
+  <enums>Enum.ВидыЦен</enums>
+  <reports>Report.АктПриемаПередачиОборудования</reports>
+  <informationRegisters>InformationRegister.ЦеныРабот</informationRegisters>
+  <informationRegisters>InformationRegister.ЦеныЗапчастей</informationRegisters>
+  <informationRegisters>InformationRegister.Гарантия</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.РезервыЗапчастей</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиЗапчастей</accumulationRegisters>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.Цвет</chartsOfCharacteristicTypes>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.СтатусыЗаказа</chartsOfCharacteristicTypes>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ТипыЦен</chartsOfCharacteristicTypes>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ПричиныСписания</chartsOfCharacteristicTypes>
+</mdclass:Configuration>

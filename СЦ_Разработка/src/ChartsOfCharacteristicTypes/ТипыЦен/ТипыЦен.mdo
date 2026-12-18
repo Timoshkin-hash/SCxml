@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="00fad4f7-3b22-41a4-be02-4be6555d32b4">
+  <producedTypes>
+    <objectType typeId="11a1ae3a-c26f-4aa2-88b8-8f41cf54f631" valueTypeId="45319b31-18fb-43a7-bec6-7d0c0b503512"/>
+    <refType typeId="d5a03745-e631-445a-8c3b-3c807a4c45bd" valueTypeId="aeafb754-3b40-4197-9502-959dffe64a21"/>
+    <selectionType typeId="84958d75-421e-4d41-a2e5-6bc10dcb88db" valueTypeId="498879da-7ec5-4b2a-ae9d-1aee846eadad"/>
+    <listType typeId="05c8ddf8-386e-488f-87c5-2fe25030bc74" valueTypeId="8420c69d-3f24-44f1-ab25-a0b25a264151"/>
+    <managerType typeId="afa4a4b8-f8ef-4878-939d-b142d8bef5fe" valueTypeId="0ef3718e-7f61-43a5-a041-78244919a2a0"/>
+    <containerType typeId="3636ceb4-1679-4dc9-8127-55a338b39324" valueTypeId="379f2d7f-c242-4aee-b04d-1f9dbd42313a"/>
+  </producedTypes>
+  <name>ТипыЦен</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы цен</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.ТипыЦен.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.ТипыЦен.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Тип цены</value>
+  </objectPresentation>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>30</length>
+    </stringQualifiers>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined/>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="ce5ddbdb-2066-426a-8034-8d447dd2dab2">
+    <name>ВидЦены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид цены</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыЦен</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:ChartOfCharacteristicTypes>

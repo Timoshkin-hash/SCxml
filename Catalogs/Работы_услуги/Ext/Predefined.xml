@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="09c98b4b-baf3-4566-ba8b-37fa4536eebb">
+		<Name>Диагностика</Name>
+		<Code>000000001</Code>
+		<Description>Диагностика</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="99fc365d-688e-4749-9669-736eb1e17818">
+		<Name>ЗаменаЭкрана</Name>
+		<Code>000000002</Code>
+		<Description>Замена экрана</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="d24604a0-8c4e-4bfe-83c4-6c4a0dcfd9bc">
+		<Name>ЗаменаАКБ</Name>
+		<Code>000000003</Code>
+		<Description>Замена АКБ</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="3f4ec920-495c-4837-8913-10e06a63b68a">
+		<Name>ЧисткаОтПыли</Name>
+		<Code>000000004</Code>
+		<Description>Чистка от пыли</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="43ad0937-c5bd-494b-9fc7-1a23d02a991a">
+		<Name>Перепрошивка</Name>
+		<Code>000000005</Code>
+		<Description>Перепрошивка</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

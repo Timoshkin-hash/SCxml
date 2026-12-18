@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.18">
+	<Item id="7e846c44-a1c3-49f7-b4bc-764adab856b9">
+		<Name>АКБ</Name>
+		<Code>000000003</Code>
+		<Description>АКБ</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="10e0cad5-7239-4e35-bd6d-8305fb22c8e1">
+		<Name>Дисплей</Name>
+		<Code>000000001</Code>
+		<Description>Дисплей</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="4104a814-1edb-4c93-b7ec-0b4d244462ee">
+		<Name>Компоненты</Name>
+		<Code>000000004</Code>
+		<Description>Компоненты</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="8e198633-b894-4090-a161-68a17e6d85c7">
+		<Name>Корпус</Name>
+		<Code>000000002</Code>
+		<Description>Корпус</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+</PredefinedData>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="93f3866d-96f4-459a-9619-42e3061c937b">
+  <producedTypes>
+    <selectionType typeId="591c4cea-34c3-4eca-b281-33d2ce267cbb" valueTypeId="e4510549-5755-4e5f-8a1b-9a3fd2b9d33f"/>
+    <listType typeId="fdee89dc-1661-4f3b-bca8-c74340030a8d" valueTypeId="4e0260e7-b188-4a91-97cc-f3e2854219a2"/>
+    <managerType typeId="5514933b-138d-461a-92c6-a4bf29f85b76" valueTypeId="52b2978c-094f-4d2a-b5a3-6c19ca006a98"/>
+    <recordSetType typeId="617fa29d-008c-4f7b-a2ec-ba7fe307785f" valueTypeId="1bde2df6-6463-4d16-a8a1-cf34c518a656"/>
+    <recordKeyType typeId="e3b9cd2a-0508-4ad5-9b65-da37814b9ea2" valueTypeId="6a3ecc4d-a9c1-4388-b65a-09234685cbf0"/>
+    <recordType typeId="29a3b5f4-df62-46c2-a7e8-2423af0937c8" valueTypeId="a02b5db5-2658-46b7-90a2-6e11b2f39aa8"/>
+    <recordManagerType typeId="202e1457-b588-4398-992a-eec490ada28c" valueTypeId="bcb3eed8-66cb-4f76-a8e6-d9393fe54bfe"/>
+  </producedTypes>
+  <name>ЦеныРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены работ</value>
+  </synonym>
+  <comment>Хранение и история цен на работы (услуги)</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="632c6844-9b80-48e2-be6f-07ce07932ce9">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <comment>Стоимость работ</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="16a3c8e1-9c1c-4dff-8035-cfd10039daa1">
+    <name>ДатаНачалаДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала действия</value>
+    </synonym>
+    <comment>Дата, с которой действует цена</comment>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="d95a8296-ee42-4277-96c6-73d4be3d5c98">
+    <name>Работа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Работа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Работы_услуги</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

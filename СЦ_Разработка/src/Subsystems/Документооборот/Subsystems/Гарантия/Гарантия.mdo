@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3edc5140-0ba6-422b-b648-eba8e8fdb1d0">
+  <name>Гарантия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Гарантия</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.Гарантия</content>
+  <parentSubsystem>Subsystem.Документооборот</parentSubsystem>
+</mdclass:Subsystem>

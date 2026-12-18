@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="faa06667-48be-4ec5-b607-8cd2e9a967c4">
+  <producedTypes>
+    <selectionType typeId="11f16491-2159-45af-b0e4-182e0f258cba" valueTypeId="dc059145-bd63-4d2d-a65b-ce4e5a014c98"/>
+    <listType typeId="aa1ded7e-5141-4f5c-b8e3-ce9f9e9425f2" valueTypeId="34008327-2836-442c-beef-d9b1c674dd73"/>
+    <managerType typeId="c197dc8d-b51d-439a-8b8d-4ca7a4fd210f" valueTypeId="41621176-6563-46db-9975-c54b1ca803f8"/>
+    <recordSetType typeId="3575e3dc-7a36-4287-9cb2-c48bcca5d709" valueTypeId="26766b01-1e42-4219-b35e-14d3eeaf8de6"/>
+    <recordKeyType typeId="a396ce8a-18fb-4ec7-a12d-e3a9cc9a17bc" valueTypeId="b26a6c66-6954-4835-83d8-dc3d446ac2b7"/>
+    <recordType typeId="3ccdf63c-5425-43c1-9820-661bf0663c58" valueTypeId="9aa0b7e9-53ba-461a-a1a5-bb401e3bfbaf"/>
+    <recordManagerType typeId="2402bd77-e74d-4a51-96fc-cd28d60595ff" valueTypeId="2b94666b-3996-4a6c-af86-56038e18d695"/>
+  </producedTypes>
+  <name>ЦеныЗапчастей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены запчастей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="fe730915-b170-41a1-8ce5-e6fbfe6909f3">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="67533c0e-095b-4995-8af2-7a3a9f9adeb4">
+    <name>ДатаНачалаДействия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала действия</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="50001eee-ac49-4efd-ae7e-f1d60d6dd167">
+    <name>Запчасть</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запчасть</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Запчасти</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="64fd3452-7c77-421e-ad63-bd1aedf61541">
+    <name>ВидЦены</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид цены</value>
+    </synonym>
+    <comment>Хранение истории цен на запчасти</comment>
+    <type>
+      <types>EnumRef.ВидыЦен</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

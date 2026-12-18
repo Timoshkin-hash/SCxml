@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8112f2b4-2984-4f66-953c-a85eb42521e1">
+  <producedTypes>
+    <objectType typeId="1dc68e61-a3b3-4425-b0a8-e748711ec71a" valueTypeId="8df4a356-d817-4de8-943d-a7145a7b298d"/>
+    <managerType typeId="99c89911-f6f8-4940-b66e-b68227a31d29" valueTypeId="d45b9396-ee37-43e0-9216-5a1bb9f7ff6f"/>
+  </producedTypes>
+  <name>АктПриемаПередачиОборудования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Акт приема-передачи оборудования</value>
+  </synonym>
+  <comment>Печатная форма документа «ЗаказНаРемонт» для передачи клиенту при приеме устройства в ремонт</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АктПриемаПередачиОборудования.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="c295d185-86f3-4aa0-887f-3f47954adfe5">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

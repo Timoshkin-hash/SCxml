@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCharacteristicTypes xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="96b5ec76-6c30-4ed0-881d-cd1e9683da0a">
+  <producedTypes>
+    <objectType typeId="7543bcc2-816e-46be-a60c-5c007c1f93e3" valueTypeId="9c073474-209f-4911-b6ed-e92b3ad82757"/>
+    <refType typeId="1847a5ee-8d26-4fa2-ad26-ec61e105e5b8" valueTypeId="57e47de9-3e13-4f54-8108-4b46a27a157a"/>
+    <selectionType typeId="e0b8562c-60c8-4fc6-be0a-db1a15757353" valueTypeId="fb02edc0-e6d8-4e2c-8735-7793ae8be3cb"/>
+    <listType typeId="1a5d0002-a78b-4c56-a9f9-365d50c40907" valueTypeId="60e942e1-6bcb-4a4b-b052-969ef4b89250"/>
+    <managerType typeId="0349e586-772e-4b2a-8c7e-4182ffe3bbd1" valueTypeId="e964b7db-86ab-477b-a476-cb55f69d842a"/>
+    <containerType typeId="df7f1e3c-a0ec-4bf0-9db8-9c2343b939c6" valueTypeId="64894d20-b251-42a2-8e1e-a3c4fbb2b5bf"/>
+  </producedTypes>
+  <name>СтатусыЗаказа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы заказа</value>
+  </synonym>
+  <comment>Управление жизненным циклом заказа</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCharacteristicTypes.СтатусыЗаказа.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCharacteristicTypes.СтатусыЗаказа.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Статус заказа</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Статусы заказа</value>
+  </listPresentation>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <descriptionLength>25</descriptionLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="1d1dfeb8-def4-4d5c-a28a-0e98991a4ccf">
+      <name>Принят</name>
+      <description>Принят</description>
+      <code>000000001</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="c942ecee-c651-4105-9826-ecf285246631">
+      <name>НаДиагностике</name>
+      <description>На диагностике</description>
+      <code>000000002</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="15e85187-1ab0-44ac-9aa9-1ecbd9d19567">
+      <name>ОжидаетСогласования</name>
+      <description>Ожидает согласования</description>
+      <code>000000003</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="3c8c2199-533f-44c9-a930-43087ab23b02">
+      <name>ВРаботе</name>
+      <description>В работе</description>
+      <code>000000004</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="1e6c0e6b-6698-4112-b9f6-c8df072a92d4">
+      <name>Готов</name>
+      <description>Готов</description>
+      <code>000000005</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="2224ef07-9ba3-436b-b14b-60e614ea2ccd">
+      <name>Выдан</name>
+      <description>Выдан</description>
+      <code>000000006</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+    <items id="f61c025f-e698-44d3-b8c1-df6757625ced">
+      <name>Отменен</name>
+      <description>Отменен</description>
+      <code>000000007</code>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:ChartOfCharacteristicTypes>

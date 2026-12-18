@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af061eac-cbdb-48e4-b94d-bb31a8209dba">
+  <producedTypes>
+    <selectionType typeId="e9f6af3d-82cc-46c0-871a-39c6ca493ffc" valueTypeId="df01fc72-b3e9-4ed6-b758-d95be4cc6e8b"/>
+    <listType typeId="f8e86a63-38f0-478a-bced-9414fa815db7" valueTypeId="f0580728-762d-465c-99a0-fdc8e2f1f625"/>
+    <managerType typeId="9c62e022-3ad3-448c-83c2-496ba350acc5" valueTypeId="bb07feeb-e832-4261-ac93-7c1277fefe69"/>
+    <recordSetType typeId="0bec3019-3528-4b19-abb2-b748afa4f661" valueTypeId="f27c4acb-7733-4818-b7a6-2fc18d31c36a"/>
+    <recordKeyType typeId="bcc8a740-6d57-4b5b-8628-50b6e43f5976" valueTypeId="8a9b451d-ffd0-4760-a92d-a8d7ec40b39f"/>
+    <recordType typeId="3a71ae2a-ead2-4097-9f3b-0bc5e37b4e58" valueTypeId="a3110ff8-b762-43b2-9ea8-e7762c1fcf80"/>
+    <recordManagerType typeId="d0ed8d96-c53c-4e2d-89db-08ca87c2bfc4" valueTypeId="8724f7ce-893d-4977-877e-8961ef80559a"/>
+  </producedTypes>
+  <name>Гарантия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Гарантия</value>
+  </synonym>
+  <comment>Гарантия на запчасти, работы</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Гарантия</value>
+  </recordPresentation>
+  <resources uuid="e3b80399-1064-4a0b-9d6d-3e4cf36b273d">
+    <name>ДатаНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ДФ=dd.MM.yyyy</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ДФ=dd.MM.yyyy</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="7c28efa0-9888-4d27-bc6e-2920fbda83a6">
+    <name>ДатаОкончания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата окончания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ДФ=dd.MM.yyyy</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ДФ=dd.MM.yyyy</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="9b814bca-0319-48ca-a4cd-62c374c3c922">
+    <name>Условия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Условия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Условия гарантии (что покрывает)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </attributes>
+  <dimensions uuid="9d564bfb-47d8-4af4-8db2-ca754176a13f">
+    <name>Заказ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ</value>
+    </synonym>
+    <comment>Заказ, на который предоставлена гарантия</comment>
+    <type>
+      <types>DocumentRef.ЗаказНаРемонт</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="56fd1aa0-670d-4a1c-9c23-e1d2771cee0b">
+    <name>УстройствоКлиента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Устройство клиента</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

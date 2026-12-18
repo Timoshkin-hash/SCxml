@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02034633-c782-494e-a045-7c1bbbfc6f16">
+  <producedTypes>
+    <objectType typeId="91041357-af2e-4d3a-8b38-926332480f94" valueTypeId="3e8aeaa3-5a5b-4986-ab77-d1a4c4605fa0"/>
+    <refType typeId="b32d8a44-313f-4f33-8b8a-1d5fcec7826d" valueTypeId="f1bec9fe-9ae4-4874-b0e8-bdcda55bf9e9"/>
+    <selectionType typeId="e58af1a2-c14e-400f-88d7-bd5f6d808e48" valueTypeId="33496f69-eb3f-4680-88b7-d6b297dc350b"/>
+    <listType typeId="43b07553-e92f-4e5e-b2ed-6c3060a4651c" valueTypeId="063c7c2d-2e95-4621-aae8-f0884c2d7c3d"/>
+    <managerType typeId="2b02ca65-6315-41a5-919f-efbc7847ff15" valueTypeId="2f2bea80-6432-41e6-95ec-7ba0f801249f"/>
+  </producedTypes>
+  <name>Модели</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модели</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Модели.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Модели.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Модель</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Модели</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="04cdaa0b-2bae-4e5a-bc6e-9e24f831c2da">
+    <name>Производитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Производитель</value>
+    </synonym>
+    <comment>Производитель устройства</comment>
+    <type>
+      <types>CatalogRef.Производители</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c23bff23-1cea-48ed-95cc-7763f47cf5e5">
+    <name>Устройство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Устройство</value>
+    </synonym>
+    <comment>Тип устройства (Телефон, Ноутбук и т.д.)</comment>
+    <type>
+      <types>CatalogRef.Устройства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

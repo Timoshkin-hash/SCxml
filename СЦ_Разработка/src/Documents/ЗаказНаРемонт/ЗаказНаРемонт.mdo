@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="586aacd5-6184-4034-830e-10b2e8f5cfbc">
+  <producedTypes>
+    <objectType typeId="d6814bf7-e1a2-482b-87b5-c3ceb04ce7ca" valueTypeId="8089b384-0188-47b2-ba2c-588ae7edffca"/>
+    <refType typeId="47890157-876b-4d76-988e-a39e8bdaceb4" valueTypeId="45d32d02-0dad-4032-9559-d62f3f9e15bc"/>
+    <selectionType typeId="31a92b24-1851-4334-a3c9-83f5ba1b2b16" valueTypeId="0715e121-9f79-4b73-a2c9-f0d945826c8c"/>
+    <listType typeId="a3cc0ad4-69e4-420b-a679-150151580c15" valueTypeId="8e3b4474-9f7a-4264-9844-110626b224f1"/>
+    <managerType typeId="78a17231-5ba0-4541-91a4-d202c33e78f4" valueTypeId="676f0fbe-df51-46a0-866e-544e7c501fa7"/>
+  </producedTypes>
+  <name>ЗаказНаРемонт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказ на ремонт</value>
+  </synonym>
+  <comment>Регистрация заказа на ремонт, управление жизненным циклом ремонта</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗаказНаРемонт.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Заказ на ремонт</value>
+  </objectPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="343bb5fd-4ef9-46e4-868a-914373b63209">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0dd0a37e-e3aa-4613-9d99-53e875b48d80">
+    <name>Устройство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Устройство</value>
+    </synonym>
+    <comment>Тип устройства</comment>
+    <type>
+      <types>CatalogRef.Устройства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <quickChoice>Use</quickChoice>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ee37d5bd-14a0-4a74-97fd-8c983e0e3cd1">
+    <name>Модель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель</value>
+    </synonym>
+    <comment>Модель устройства</comment>
+    <type>
+      <types>CatalogRef.Модели</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <quickChoice>Use</quickChoice>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cd93c535-e7a2-4723-8bca-67361c6e1cd1">
+    <name>СерийныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Серийный номер</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dd1e16b1-3107-4591-b11c-64e5fd34231c">
+    <name>ВнешнийВид</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внешний вид</value>
+    </synonym>
+    <comment>Описание внешнего вида, повреждений</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4117b160-6f3e-40f2-bbb5-beda2959ea22">
+    <name>Неисправность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Неисправность</value>
+    </synonym>
+    <comment>Описание неисправности со слов клиента</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4384e757-89ba-4862-8b3c-ac05c12b6531">
+    <name>Мастер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мастер</value>
+    </synonym>
+    <comment>Ответственный мастер</comment>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f0ab3941-0c73-49f5-973c-241fab004747">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <comment>Текущий статус заказа</comment>
+    <type>
+      <types>ChartOfCharacteristicTypesRef.СтатусыЗаказа</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="616a44b9-84f2-495c-9b7e-2f874b3fae26">
+    <name>СуммаЗаказа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма заказа</value>
+    </synonym>
+    <comment>Итоговая сумма заказа (вычисляемый)</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="2012b245-9dd9-4632-ad78-79747152753a">
+    <producedTypes>
+      <objectType typeId="f53b14b4-7efc-4880-b396-1ae83412e485" valueTypeId="28033f8a-d96a-47ca-99ca-7fc275420900"/>
+      <rowType typeId="2e87f0dd-779b-4073-a115-40a7e2a65f52" valueTypeId="6c74ef68-a17c-493d-b4a3-b8918b7f1666"/>
+    </producedTypes>
+    <name>РаботыТЧ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Работы ТЧ</value>
+    </synonym>
+    <attributes uuid="019ea2e7-cb89-4764-ae54-85d7a977bf36">
+      <name>Работа</name>
+      <synonym>
+        <key>ru</key>
+        <value>Работа, услуга</value>
+      </synonym>
+      <comment>Вид работы/услуги</comment>
+      <type>
+        <types>CatalogRef.Работы_услуги</types>
+      </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Вид работы/услуги</value>
+      </toolTip>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="001d5f86-1255-4291-8de7-ca2ecd2f31ec">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:StringValue">
+        <value>1</value>
+      </minValue>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a4b647af-1cb1-4c58-97ff-1f8e4e353fc5">
+      <name>Резерв</name>
+      <synonym>
+        <key>ru</key>
+        <value>Резерв</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9dc5efee-2bff-4dee-a55d-bde221c54fee">
+      <name>Цена</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена</value>
+      </synonym>
+      <comment>Цена за единицу работ/услуг</comment>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="ae8723f9-379b-47b6-9e15-fef3c2f5eb1d">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <comment>Сумма по строке (вычисляемый)</comment>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="e2dac633-ee9c-4a00-86c4-044cf2d419b8">
+    <producedTypes>
+      <objectType typeId="a4886f57-b5d9-441e-b54c-25b62c10ef42" valueTypeId="54e066ee-a693-4c0f-8c99-09b3898b23b8"/>
+      <rowType typeId="00abeaf9-53c1-405e-9d2f-55443fc13433" valueTypeId="1b93f02f-811c-4211-a08e-fa57708c6275"/>
+    </producedTypes>
+    <name>ИспользуемыеЗапчастиТЧ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Используемые запчасти ТЧ</value>
+    </synonym>
+    <attributes uuid="db725fb4-089b-4bb7-b838-0de512e503b9">
+      <name>Запчасть</name>
+      <synonym>
+        <key>ru</key>
+        <value>Запчасть</value>
+      </synonym>
+      <comment>Используемая запчасть</comment>
+      <type>
+        <types>CatalogRef.Запчасти</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="800677f4-d047-4f3c-a1aa-6670d914f0e6">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <comment>Требуемое количество</comment>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>2</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fdb1a12c-03ae-4485-b861-e209be67e8d0">
+      <name>Цена</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="c96e19a5-5d95-4427-9457-520f57d254b0">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <comment>Сумма по строке (вычисляемый)</comment>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <templates uuid="6968ff8a-cd13-4606-8427-99fdd4a49ade">
+    <name>АктПриема1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Акт приема1</value>
+    </synonym>
+    <comment>Акт приёма устройства на ремонт</comment>
+  </templates>
+</mdclass:Document>

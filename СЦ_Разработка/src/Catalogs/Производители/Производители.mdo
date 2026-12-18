@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="844aaef5-28ad-46e0-b6d6-663d0fc269d8">
+  <producedTypes>
+    <objectType typeId="04fce516-cc92-43ec-8cbe-a634167c75f4" valueTypeId="f54a820b-382e-4391-98c7-8700044e8ede"/>
+    <refType typeId="3d835cf5-5858-4f09-92fa-c5ae571196e0" valueTypeId="09e79bca-2880-4bfd-97aa-459a6a1384a0"/>
+    <selectionType typeId="1c8ae3fb-5270-4ab6-9821-0239fbd2c098" valueTypeId="7ca2a79c-4480-4a1c-aa91-c9e95f81646e"/>
+    <listType typeId="3b11fe52-4f0a-4e17-aeb9-e6b7e848a7b5" valueTypeId="00d62379-7a7e-422a-94d2-13d66030261e"/>
+    <managerType typeId="6bbedbe9-f9c9-425b-8795-003d8d4a7417" valueTypeId="a314bfcc-800e-46d9-a1da-f89742b927b7"/>
+  </producedTypes>
+  <name>Производители</name>
+  <synonym>
+    <key>ru</key>
+    <value>Производители</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Производители.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Производители.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Производитель</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="015a43f6-7fad-49cb-89ff-31d19df3dbea">
+      <name>Apple</name>
+      <description>Apple</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
